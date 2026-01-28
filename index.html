@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment-1.1 | Student Registration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f4f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .page-title {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .page-title h1 {
+      margin-bottom: 5px;
+    }
+
+    .page-title p {
+      color: #555;
+      margin-top: 0;
+    }
+
+    form {
+      max-width: 350px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 0;
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+
+    input:required:invalid {
+      border-color: #e63946;
+    }
+
+    input:required:valid {
+      border-color: #2a9d8f;
+    }
+
+    button {
+      margin-top: 16px;
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 4px;
+      background: #007bff;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="page-title">
+    <h1>Experiment-1.1</h1>
+    <p>Student Registration Form</p>
+  </div>
+
+  <form>
+    <h2>Registration</h2>
+
+    <label for="name">Full Name *</label>
+    <input
+      type="text"
+      id="name"
+      name="name"
+      required
+      pattern="^[A-Za-z\s]{2,40}$"
+      placeholder="Enter your full name">
+
+    <label for="email">Email *</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      required
+      placeholder="example@domain.com">
+
+    <label for="age">Age (17–60) *</label>
+    <input
+      type="number"
+      id="age"
+      name="age"
+      required
+      min="17"
+      max="60"
+      placeholder="Enter your age">
+
+    <button type="submit">Register</button>
+  </form>
+
+</body>
+</html>
